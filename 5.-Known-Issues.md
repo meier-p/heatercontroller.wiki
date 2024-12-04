@@ -1,0 +1,16 @@
+-   **Code Structure:**
+    -   The code is in the alpha stage and may contain "quick and dirty" implementations.
+    -   **Multiple Definitions Warning:** There is a warning because a variable is used in one of the libraries for the same purpose; it needs to be fixed.
+    -   **Deprecated JSON Functions:** The code uses deprecated JSON functions that need to be updated to newer versions.
+-   **Stability:**
+    -   **MQTT Connections:** If you have a bad Wi-Fi connection, the MQTT communication can be flaky. There is no failsafe if the MQTT broker is not available yet. It hasn't been tested if the controller will work properly without the MQTT broker present.
+    -   **Error Handling:** Needs enhancement across various modules to improve reliability.
+-   **Installation Routine:**
+    -   **No Setup Wizard:** Initial configuration is manual and may be complex for some users.
+    -   **Improvement Needed:** Configuration should be done through an interface (or Node-RED dashboard), and settings should be stored persistently on the controller.
+-   **Compatibility:**
+    -   **Pinout Differences:** Using different ESP32 boards may require code adjustments.
+    -   **Servo Operation:** Physical valves are not yet designed, limiting servo functionality testing.
+-   **Humidity Control:**
+    -   **Not Yet Supported:** Humidity management features are planned for future updates.
+    -   **Future Implementation:** Will involve automated ventilation and humidity sensors.
